@@ -1,0 +1,43 @@
+body
+{
+    background-color: chocolate;
+}
+h1
+{
+    text-align: center;
+    background-color: red;
+}
+p 
+{
+    font-family: Verdana
+    font-style; italic;
+    color: green;
+}
+h2
+{
+    font-weight: bold;
+    color: aqua;
+}
+p
+{
+    font-family: Verdana;
+    color: antiquewhite;
+}
+.italique
+{
+    font-style: italic;
+}
+.gras
+{
+    font-weight: bold;
+}
+h1{
+    animation :couleur 1s infinite; 
+}
+
+@keyframes couleur {
+    0% {color: red;}
+    33% {color: blue;}
+    66% {color: green;}
+    100% {color: yellow;}
+}
